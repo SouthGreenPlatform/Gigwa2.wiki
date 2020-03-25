@@ -3,7 +3,7 @@
 ### Latest version may be tested online at https://gigwa.southgreen.fr/
 **Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
 
-## v2.3-RELEASE webapp and bundles are available for download on Gigwa homepage as of march 25th, 2020:
+## v2.3-RELEASE webapp and bundles are available for download, along with Docker container info on Gigwa homepage as of march 25th, 2020:
 ### https://southgreen.fr/content/gigwa
 
 **New in v2.3:**
