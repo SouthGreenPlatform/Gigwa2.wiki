@@ -1,5 +1,8 @@
 # Welcome to the Gigwa2 wiki!
 
+### Latest version may be tested online at https://gigwa.southgreen.fr/
+**Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
+
 ## v2.3-RELEASE webapp and bundles are available for download on Gigwa homepage as of march 25th, 2020:
 ### https://southgreen.fr/content/gigwa
 
@@ -14,9 +17,6 @@
 * Various bugfixes
 * NB1: As of v2.3 the --directoryperdb option is set by default when launching MongoDB. Please refer to https://docs.mongodb.com/manual/reference/configuration-options/#storage.directoryPerDB if you need to migrate existing data (alternatively, you may disable that option in docker-compose.yml for Docker or in the startGigwa script for bundles)
 * NB2: As of v2.3, in bundles, tomcat and mongodb binaries' folders are named just "tomcat" and "mongodb" (no more version numbers). This will help keep startGigwa / stopGigwa scripts consistent across future releases.
-
-### Latest version may be tested online at http://gigwa.southgreen.fr/
-**Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
 
 ---
 
