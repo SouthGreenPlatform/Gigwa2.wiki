@@ -3,6 +3,26 @@
 ### Latest version may be tested online at https://gigwa.southgreen.fr/
 **Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
 
+## v2.4-RELEASE webapp and bundles are available for download, along with Docker container info on Gigwa homepage as of august 6th, 2021:
+### https://southgreen.fr/content/gigwa
+
+**Changes in v2.4:**
+
+* Speed improvements in variant search, density chart calculation and (especially) export procedures
+* Ability to export individuals' metadata (when available) along with genotyping data
+* Made group discrimination feature available regardless of selected genotype patterns
+* Integrated Flapjack-Bytes prototype for online visualization of datasets exported into Flapjack format
+* Allowed feeding individual's metadata from multiple BrAPI (V1) sources at a time
+* Implementation of BrAPI V2 calls covering pretty much the entire Gigwa data model 
+* Migrated Swagger interface to Springfox3
+* Showing host name for each existing database in the administration section
+* Various bugfixes
+* Upgraded several prime Java dependencies (Spring-data, MongoDB driver, htsjdk...) and third-party software for bundles (JRE v8u291, Tomcat v8.5.66, MongoDB v4.2.15)
+
+NB: As of v2.4, in Docker images and bundles, default WiredTiger compression algorithm is zstd rather than zlib (configured in startGigwa.* scripts)
+
+---
+
 ## v2.3-RELEASE webapp and bundles are available for download, along with Docker container info on Gigwa homepage as of march 25th, 2020:
 ### https://southgreen.fr/content/gigwa
 
