@@ -8,7 +8,7 @@
 **Changes in v2.4.1:**
 
 * Importing using as many threads as available cores (faster!)
-* Now storing sequence length when provided in VCF (and thus able to re-export it)
+* Now storing sequence length when provided in VCF (and this able to re-export it)
 * Fixed a **[major bug](https://github.com/SouthGreenPlatform/Gigwa2/issues/19)** (introduced **in v2.4**) making variant genotypes appear several times when exporting from multi-project databases
 * Solved miscellaneous minor issues
 
@@ -50,21 +50,21 @@ NB: As of v2.4, in Docker images and bundles, default WiredTiger compression alg
 
 ---
 
-## v2.2 webapp and bundles are available for download on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of july 15th, 2019:
+## v2.2 is available for download on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of july 15th, 2019:
 
 **v2.2 provides much faster hapmap import and allows any authentified user to add his own metadata!**
 By upgrading MongoDB version from 4.0.4 to 4.0.10, it also becomes compatible with curl4 
 
 ---
 
-## v2.1 webapp and bundles are available for download on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of may 17th, 2019:
+## v2.1 is available for download on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of may 17th, 2019:
 
 **v2.1 fixes various bugs and features a query-bookmarking functionality!**
 It also allows to define import and export size limits more conveniently (refer to maxImportSize and maxSearchableBillionGenotypes properties in the docs: for both of them a default setting may now be used in conjunction with settings specific to each user)
 
 ---
 
-## v2.0 webapp is available for download on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of february 27th, 2019:
+## v2.0 is available for download on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of february 27th, 2019:
 Because of modifications in the data structure, v2 is incompatible with data imported using previous versions
 
 v2 is faster, more robust, and adds lots of new functionalities. Documentation is now embedded in the web-application
