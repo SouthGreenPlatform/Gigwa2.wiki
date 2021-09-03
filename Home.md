@@ -3,8 +3,19 @@
 ### Latest version may be tested online at https://gigwa.southgreen.fr/
 **Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
 
-## v2.4-RELEASE webapp and bundles are available for download, along with Docker container info on Gigwa homepage as of august 6th, 2021:
-### https://southgreen.fr/content/gigwa
+## v2.4.1 is available on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of september 3rd, 2021:
+
+**Changes in v2.4.1:**
+
+* Importing using as many threads as available cores (faster!)
+* Now storing sequence length when provided in VCF (and thus able to re-export it)
+* Fixed a **[major bug](https://github.com/SouthGreenPlatform/Gigwa2/issues/19)** (introduced **in v2.4**) making variant genotypes appear several times when exporting from multi-project databases
+* Solved miscellaneous minor issues
+
+---
+
+## v2.4 is available on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of august 6th, 2021:
+> :warning: **Don't use v2.4, it [contains a bug](https://github.com/SouthGreenPlatform/Gigwa2/issues/19)**: please use v2.4.1 instead!
 
 **Changes in v2.4:**
 
@@ -23,8 +34,7 @@ NB: As of v2.4, in Docker images and bundles, default WiredTiger compression alg
 
 ---
 
-## v2.3-RELEASE webapp and bundles are available for download, along with Docker container info on Gigwa homepage as of march 25th, 2020:
-### https://southgreen.fr/content/gigwa
+## v2.3 is available on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of march 25th, 2020:
 
 **New in v2.3:**
 
@@ -40,24 +50,21 @@ NB: As of v2.4, in Docker images and bundles, default WiredTiger compression alg
 
 ---
 
-## v2.2-RELEASE webapp and bundles are available for download on Gigwa homepage as of july 15th, 2019:
-### http://southgreen.fr/content/gigwa
+## v2.2 webapp and bundles are available for download on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of july 15th, 2019:
 
 **v2.2 provides much faster hapmap import and allows any authentified user to add his own metadata!**
 By upgrading MongoDB version from 4.0.4 to 4.0.10, it also becomes compatible with curl4 
 
 ---
 
-## v2.1-RELEASE webapp and bundles are available for download on Gigwa homepage as of may 17th, 2019:
-### http://southgreen.fr/content/gigwa
+## v2.1 webapp and bundles are available for download on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of may 17th, 2019:
 
 **v2.1 fixes various bugs and features a query-bookmarking functionality!**
 It also allows to define import and export size limits more conveniently (refer to maxImportSize and maxSearchableBillionGenotypes properties in the docs: for both of them a default setting may now be used in conjunction with settings specific to each user)
 
 ---
 
-## v2.0-RELEASE webapp is available for download on Gigwa homepage as of february 27th, 2019:
-### http://southgreen.fr/content/gigwa
+## v2.0 webapp is available for download on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of february 27th, 2019:
 Because of modifications in the data structure, v2 is incompatible with data imported using previous versions
 
 v2 is faster, more robust, and adds lots of new functionalities. Documentation is now embedded in the web-application
