@@ -3,6 +3,24 @@
 ### Latest version may be tested online at https://gigwa.southgreen.fr/
 **Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
 
+## v2.5 is available on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of april 1st, 2022:
+
+**Changes in v2.5:**
+
+* Additional import formats: Intertek, Flapjack
+* Ability to select markers by ID lists
+* **Embedded IGV.js**, along with tens of remotely available genomes
+* Enhanced version of Flapjack-Bytes (faster loading, more features implemented)
+* Dynamic statistical analysis graphs: **Fst, Tajima’s D**
+* **Single-Sign-On** compatibility via C.A.S. implementation
+* Database **dump / restore** facility
+* Enhanced BrAPI v1 & v2 metadata pulling functionality (working with germplasm & sample entities)
+* Significant speed improvements for imports & exports
+
+:warning: Upgrading an **existing Docker container** to v2.5 requires running a preliminary script, please refer to [this explanation](https://github.com/SouthGreenPlatform/Gigwa2/issues/41)
+
+---
+
 ## v2.4.1 is available on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of september 3rd, 2021:
 
 **Changes in v2.4.1:**
