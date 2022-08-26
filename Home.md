@@ -3,6 +3,20 @@
 ### Latest version may be tested online at https://gigwa.southgreen.fr/
 **Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
 
+## v2.5.1 is available on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of august 26th, 2022:
+
+**Changes in v2.5.1:**
+
+* At genotype import time, support for sample / individual mapping file, providing ability to consider provided biological material names as samples rather than individuals
+* Support for sample metadata (may be uploaded or pulled via BrAPI)
+* BrAPI V2: added consistency to germplasm-related calls, implemented additional sample-related functionalities
+* Flapjack-Bytes now able to display unmapped variants
+* Various bugfixes
+
+:warning: Upgrading an **existing Docker container** from versions prior to v2.5 requires running a preliminary script, please refer to [this explanation](https://github.com/SouthGreenPlatform/Gigwa2/issues/41)
+
+---
+
 ## v2.5 is available on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of april 1st, 2022:
 
 **Changes in v2.5:**
