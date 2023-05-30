@@ -3,6 +3,18 @@
 ### Latest version may be tested online at https://gigwa.southgreen.fr/
 **Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
 
+## v2.6.1 is available on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of may 30th, 2023:
+
+**Changes in v2.6.1:**
+
+* Added means to view/update project description from administration interface
+* Changed chart interval size default and max values to respectively 200 and 500
+* Better support for filtering non-SNP variants by position (now accounts for end-sites)
+* Fixed a query bug (introduced with v2.6 :warning:) leading some filter combinations to erroneously return 0 result => we advise to activate the below setting to clear possible wrong cached counts
+* Added "clearCachedCountsOnStartup" config property
+
+---
+
 ## v2.6 is available on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of may 5th, 2023:
 
 **Changes in v2.6:**
