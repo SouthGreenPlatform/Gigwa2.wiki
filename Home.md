@@ -3,7 +3,7 @@
 ### Latest version may be tested online at https://gigwa.southgreen.fr/
 **Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
 
-## v2.7 is available at [[Gigwa homepage](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.7-RELEASE)](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.7-RELEASE) as of january 25th, 2024:
+## v2.7 is available at [[[Gigwa homepage](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.7-RELEASE)](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.7-RELEASE)] as of january 25th, 2024:
 
 **Changes in v2.7:**
 
