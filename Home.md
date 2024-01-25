@@ -3,6 +3,23 @@
 ### Latest version may be tested online at https://gigwa.southgreen.fr/
 **Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
 
+## v2.7 is available at [[Gigwa homepage](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.7-RELEASE)](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.7-RELEASE) as of january 25th, 2024:
+
+**Changes in v2.7:**
+
+- Support for up to 10 groups of individuals
+- New export formats : vcf.gz (bgzipped), BayPass (allele counts by population, i.e. group)
+- Instance contents summary table available from a link on the homepage
+- Ability to add a custom informative section to the homepage (see customHomepageParagraph property in online docs)
+- Ability to find gene names via a lookup widget
+- Flapjack-Bytes UI improvements
+- Added support for individuals with multiple samples in the same run
+- If a single sequence range is selected in Gigwa filters, directly focus on it when opening IGV.js
+- Simplified the genotype format in GFF3 export
+- Various bugfixes
+
+---
+
 ## v2.6.1 is available on [Gigwa homepage](https://southgreen.fr/content/gigwa) as of may 30th, 2023:
 
 **Changes in v2.6.1:**
