@@ -7,11 +7,11 @@
 **Changes on BrAPI V2 web services:**
 
 - search/germplasm: 
-  - fix to return BMS germplasmDbId into externalReferences
-  - return BMS germplasmName as Gigwa germplasmName if the germplasm was imported from BMS
+  - fix to return external germplasmDbId into externalReferences
+  - return external germplasmName as Gigwa germplasmName if the germplasm was imported from another BrAPI endpoint
 - search/samples:
   - fix to return BMS sampleDbId into externalReferences
-  - return BMS sampleName as Gigwa sampleName if the sample was imported from BMS
+  - return external sampleName as Gigwa sampleName if the sample was imported from another BrAPI endpoint
 - search/calls & search/allematrix:
   - fix on pagination
 
