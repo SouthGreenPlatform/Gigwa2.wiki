@@ -4,7 +4,7 @@
 **Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
 
 ## Ongoing changes available on https://gigwa-dev.southgreen.fr/
-### Changes on BrAPI V2 web services
+**Changes on BrAPI V2 web services:**
 
 - search/germplasm: 
   - fix to return BMS germplasmDbId into externalReferences
