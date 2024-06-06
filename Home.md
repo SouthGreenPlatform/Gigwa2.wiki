@@ -3,6 +3,18 @@
 ### Latest version may be tested online at https://gigwa.southgreen.fr/
 **Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
 
+## Ongoing changes available on https://gigwa-dev.southgreen.fr/
+### Changes on BrAPI V2 web services
+
+- search/germplasm: 
+  - fix to return BMS germplasmDbId into externalReferences
+  - return BMS germplasmName as Gigwa germplasmName if the germplasm was imported from BMS
+- search/samples:
+  - fix to return BMS sampleDbId into externalReferences
+  - return BMS sampleName as Gigwa sampleName if the sample was imported from BMS
+- search/calls & search/allematrix:
+  - fix on pagination
+
 ## v2.7 is available at [https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.7-RELEASE](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.7-RELEASE) as of january 25th, 2024:
 
 **Changes in v2.7:**
