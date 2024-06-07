@@ -9,11 +9,18 @@
 - search/germplasm: 
   - fix to return external germplasmDbId into externalReferences
   - return external germplasmName as Gigwa germplasmName if the germplasm was imported from another BrAPI endpoint
+  - filter on germplasmNames : look also in external germplasmNames (available for germplasm imported from BrAPI endpoint)
 - search/samples:
-  - fix to return BMS sampleDbId into externalReferences
+  - fix to return external sampleDbId into externalReferences
   - return external sampleName as Gigwa sampleName if the sample was imported from another BrAPI endpoint
+  - filter on sampleNames : look also in external sampleNames (available for samples imported from BrAPI endpoint)
 - search/calls & search/allematrix:
   - fix on pagination
+- search/callsets:
+  - return external sampleDbId into externalReferences if the germplasm was imported from another BrAPI endpoint
+  - return external sampleName as Gigwa sampleName if the sample was imported from another BrAPI endpoint
+  - hide sampleNames filter from swagger doc because this filter is not managed yet
+
 
 ## v2.7 is available at [https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.7-RELEASE](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.7-RELEASE) as of january 25th, 2024:
 
