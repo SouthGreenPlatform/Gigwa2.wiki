@@ -3,6 +3,26 @@
 ### Latest version may be tested online at https://gigwa.southgreen.fr/
 **Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
 
+## v2.9 is available at [https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.9-RELEASE](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.9-RELEASE) as of january 15th, 2025:
+
+**Changes in v2.9:**
+
+- Added means to link existing databases to taxa from back-office
+- Added support for user email addresses
+- Added password override feature (for users with a known email address)
+- In charts, now calculating VCF numeric field (DP, GQ...) series as averaged
+- PLINK import: added support for INDELs without unknown alleles (provided as I/D)
+- Enabled Jukes-Cantor Newick tree export by default (stable enough)
+- Parallelized export procedure (significantly faster, including for displaying genotypes in IGV.js)
+- Flapjack-Bytes: Fixed scrollbar bugs, optimized genotype load time
+- Added means to customize UI (persistently across webapp updates)
+- Provided means to rearrange metadata columns' order
+- Added a DB_CREATOR role allowing some users to create databases for which they automatically become supervisors
+- Removed forbidMongoDiskUse config parameter
+- Various bugfixes
+
+---
+
 ## v2.8 is available at [https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.8-RELEASE](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.8-RELEASE) as of july 2nd, 2024:
 
 **Changes in v2.8:**
