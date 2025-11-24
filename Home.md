@@ -3,6 +3,21 @@
 ### Latest version may be tested online at https://gigwa.southgreen.fr/
 **Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
 
+## v2.10 is available at [https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.10-RELEASE](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.10-RELEASE) as of november 21st, 2025:
+
+**Changes in v2.10:**
+
+- UI now allows working on multiple projects at once (for variant search, visualization and export)
+- Support for importing several genotypes for a same sample (via the implementation of the callset concept, as in BrAPI V2)
+- UI now able to work with samples instead of individuals (in which case biological material may be selected using sample metadata and/or individual metadata, and genotype synthesis for search and export is made at the sample level)
+- Added support for importing INDELs via the Intertek format
+- New export format: Jukes-Cantor distance matrix
+- New export format: PCA (beta functionality disabed by default, activated by setting the enableExperimentalFeatures config parameter to true, and which can be assigned a maximum samples x SNPs matrix size using the undocumented maxPcaMatrixSize config parameter)
+- New config parameters (see docs for details): customTermsOfUseHtmlParagraph, termsOfUseCookieDuration, termsToAcceptToMakeDatabasePublic, mandatorySampleMetadata, mandatoryIndividualMetadata, alleleSearchMaxTotalPageSize
+- Various speed optimizations and bugfixes
+
+---
+
 ## v2.9 is available at [https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.9-RELEASE](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.9-RELEASE) as of january 15th, 2025:
 
 **Changes in v2.9:**
