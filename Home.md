@@ -3,6 +3,29 @@
 ### Latest version may be tested online at https://gigwa.southgreen.fr/
 **Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
 
+## v2.11 is available at [https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.11-RELEASE](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.11-RELEASE) as of january 22nd, 2026:
+
+**Changes in v2.11:**
+
+- Made PCA export an official feature
+- Added ASD (allele-sharing-distance) export providing both tabular distance matrix and NJ tree in Newick format
+- Merged JK-DIST and JK-NJ-NEWICK export formats into a single one called JUKES-CANTOR, providing both tabular distance matrix and NJ tree in Newick format
+- Added support for maxDistanceMatrixSize and maxPcaMatrixSize config parameters
+- Added charts for missing data distribution and heterozygosity distribution
+- Fixed ordering of bio-entities in DARwin format export's .don file
+- Provided means for administrators to fix out-of-date allele lists in existing records (seldom-happening issue only likely to occur when doing incremental imports via mutiple projects / runs, thus making the system discover new alleles for already known variants; will no more happen from v2.11)
+* Fixed a chart query bug (introduced with v2.10 :warning:) leading to erroneously chart data in some cases when using multiple projects / runs
+- Various optimizations and bug fixes
+
+**Security warnings**
+
+- By default, Gigwa uses MongoDB 4.2, which we currently recommend for performance reasons. This setup remains safe as long as zlib network compression is not enabled. CVE‑2025‑14847 only affects MongoDB servers started with --networkMessageCompressors zlib (or equivalent configuration). Gigwa does not require network compression, and storage‑level compression (e.g. WiredTiger zstd) is not affected.
+We are actively working on a new major (v3) Gigwa release planned for this year, that will take advantage of recent MongoDB versions, including improvements in performance and security. Until then, users should simply ensure that zlib network compression is not activated.
+
+- We recommend using Tomcat versions 9.0.99+ to avoid vulnerability CVE-2025-24813. New bundles and Docker image are now based on Tomcat v9.0.113
+
+---
+
 ## v2.10 is available at [https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.10-RELEASE](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.10-RELEASE) as of november 21st, 2025:
 
 **Changes in v2.10:**
