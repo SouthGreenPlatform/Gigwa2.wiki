@@ -3,6 +3,19 @@
 ### Latest version may be tested online at https://gigwa.southgreen.fr/
 **Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
 
+## v2.12 is available at [https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.12-RELEASE](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.12-RELEASE) as of march 13th, 2026:
+
+**Changes in v2.12:**
+
+- Allowed up to 5000 intervals for charts, allowed to increase display width up to 10x
+- Exporting functional annotations (when available) into separate .ann file for formats other than VCF
+- Speed optimizations on BrAPI v2's /search/allelematrix and /search/calls endpoints
+- Collect user consent before communicating with Google Analytics (when enabled)
+- Added igvProxiedDomains config parameter (allows to use an internal Proxy to workaround CORS issues in accessing genome / track files)
+- Various bug fixes
+
+---
+
 ## v2.11 is available at [https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.11-RELEASE](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.11-RELEASE) as of january 22nd, 2026:
 
 **Changes in v2.11:**
