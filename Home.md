@@ -3,6 +3,21 @@
 ### Latest version may be tested online at https://gigwa.southgreen.fr/
 **Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
 
+## v2.13 is available at [https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.13-RELEASE](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.13-RELEASE) as of july 8th, 2026:
+
+**Changes in v2.13:**
+- Added /gigwa/search/genotypes endpoint for getting genotyping data aggregated at either callSet, sample or individual level
+- Added support for variantNames in POST /brapi/v2/search/variants and variantName in GET /brapi/v2/variants
+- Added /brapi/v2/delete/studies endpoint
+- Improved error handling in API endpoint implementations
+- Added support for importing in Agriplex and EBS-DArTag formats
+- Improved support for unplaced variants in investigation UI (shown as being part of a blank name sequence)
+- Made serversAllowedToImport config parameter able to cope with domain names (resolves IPs)
+- Added trustedProxies config parameter
+- Various bugfixes
+
+---
+
 ## v2.12 is available at [https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.12-RELEASE](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.12-RELEASE) as of march 13th, 2026:
 
 **Changes in v2.12:**
