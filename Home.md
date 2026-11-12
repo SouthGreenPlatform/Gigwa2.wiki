@@ -3,6 +3,19 @@
 ### Latest version may be tested online at https://gigwa.southgreen.fr/
 **Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
 
+## v2.13.1 is available at [https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.13.1-RELEASE](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.13.1-RELEASE) as of november 10th, 2026:
+
+**Changes in v2.13.1:**
+
+- Enhanced REST API error handling
+- Added support for read-counts in DArTseq format imports
+- Globally improved multithreaded queries' efficiency
+- Applied configurable size-limits to genotype exports request via BrAPI
+- Removed commons-compress dependency to rule out Brotli-related security issues (CVE-2026-111497)
+- Various bugfixes
+
+---
+
 ## v2.13 is available at [https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.13-RELEASE](https://github.com/SouthGreenPlatform/Gigwa2/releases/tag/2.13-RELEASE) as of july 8th, 2026:
 
 **Changes in v2.13:**
