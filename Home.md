@@ -60,8 +60,8 @@
 
 **Security warnings**
 
-- By default, Gigwa uses MongoDB 4.2, which we currently recommend for performance reasons. This setup remains safe as long as zlib network compression is not enabled. CVE‑2025‑14847 only affects MongoDB servers started with --networkMessageCompressors zlib (or equivalent configuration). Gigwa does not require network compression, and storage‑level compression (e.g. WiredTiger zstd) is not affected.
-We are actively working on a new major (v3) Gigwa release planned for this year, that will take advantage of recent MongoDB versions, including improvements in performance and security. Until then, users should simply ensure that zlib network compression is not activated.
+
+- [:warning:](#CVE‑2025‑14847) By default, Gigwa v2 uses **MongoDB 4.2**, which we recommend for performance reasons, but which is affected by CVE‑2025‑14847, exploitable when **zlib network compression** is enabled. This is the case by default in MongoDB 4.2, so it **must be disabled explicitly by starting mongod with --networkMessageCompressors snappy,zstd**. Bundles and the docker-compose file released after 2.13.1 will include this option and will no longer expose the MongoDB port to the network. **Users of 2.13.1 and earlier should apply both changes manually**: add the option to the mongod command line, and stop exposing the port. In docker-compose, remove the ports section of the mongo service (Gigwa does not need it, dumps included), or change it to 127.0.0.1:59393:27017 if you need to reach MongoDB from the host. In the bundle start scripts, add --bind_ip 127.0.0.1. Note that a host firewall such as ufw does not protect ports published by Docker. Gigwa does not need zlib network compression, and storage‑level compression (e.g. WiredTiger zstd) is not affected. MongoDB 4.2 no longer receives security fixes: its port must never be reachable from anything other than the Gigwa application server. The upcoming major release (v3) will rely on recent MongoDB versions.
 
 - We recommend using Tomcat versions 9.0.99+ to avoid vulnerability CVE-2025-24813. New bundles and Docker image are now based on Tomcat v9.0.113
 
